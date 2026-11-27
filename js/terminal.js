@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     about: () => `ABDUL RAZAQE VALLIPPADAN
 ------------------------------------------------
-A BCA gradua with strong skills in cybersecurity,
+A Mca student with strong skills in cybersecurity,
 network analysis, and web development. Proficient in Java,
 Python, and SQL, with hands-on experience in ethical hacking
 tools like Metasploit and OWASP ZAP. Passionate about
