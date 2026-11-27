@@ -36,7 +36,7 @@ tools like Metasploit and OWASP ZAP. Passionate about
 securing systems and contributing to IT infrastructure
 and cybersecurity roles.
 
-Location:  Bangalore, India
+Location:  Malappuram, India
 Email:     doneh7815@gmail.com
 Phone:     +91 987654321`,
     
