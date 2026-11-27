@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     about: () => `ABDUL RAZAQE VALLIPPADAN
 ------------------------------------------------
-Motivated BCA student with strong skills in cybersecurity,
+A BCA gradua with strong skills in cybersecurity,
 network analysis, and web development. Proficient in Java,
 Python, and SQL, with hands-on experience in ethical hacking
 tools like Metasploit and OWASP ZAP. Passionate about
@@ -37,8 +37,8 @@ securing systems and contributing to IT infrastructure
 and cybersecurity roles.
 
 Location:  Bangalore, India
-Email:     abdulrazaqevp@gmail.com
-Phone:     +91 9946219247`,
+Email:     doneh7815@gmail.com
+Phone:     +91 987654321`,
     
     skills: () => `TECHNICAL SKILL MATRIX
 ------------------------------------------------
@@ -78,9 +78,13 @@ Phone:     +91 9946219247`,
     
     education: () => `EDUCATION
 ------------------------------------------------
+Masters Of Computer(MCA)
+Jetking,Kochi
+2026-present
+
 BCA in Cyber Security, Ethical Hacking & Cloud Computing
 Yenepoya Deemed to be University, Bangalore
-2023 - Present
+2023 - 2026
 
 Vocational Higher Secondary Education
 SHMGVHSS, Edavanna, Malappuram
@@ -102,8 +106,8 @@ SHMGVHSS, Edavanna, Malappuram
     socials: () => `CONNECT WITH ME
 ------------------------------------------------
 LinkedIn - linkedin.com/in/abdulrazaqe
-Email    - abdulrazaqevp@gmail.com
-Phone    - +91 9946219247`,
+Email    - doneh7815@gmail.com
+Phone    - +91 987654321`,
     
     neofetch: () => {
       const activeTheme = document.documentElement.getAttribute('data-theme') || 'slate';
@@ -116,20 +120,20 @@ Phone    - +91 9946219247`,
 /_/   \\_\\____/|____/ \\___/|_____|
       
 Owner:    Abdul Razaqe Vallippadan
-Role:     BCA Student | Cybersecurity & Web Dev
+Role:     Mca Student | Cybersecurity & Web Dev
 OS:       Antigravity WebOS
 Shell:    Abdul.R CLI v1.0.0
 Theme:    ${activeTheme.toUpperCase()}
 Uptime:   ${uptimeSec} seconds
-Location: Bangalore, India
+Location: Kochi, India
 Status:   Open for internships & opportunities!`;
     },
     
     contact: () => `GET IN TOUCH
 ------------------------------------------------
-Email:    abdulrazaqevp@gmail.com
-Phone:    +91 9946219247
-Location: Bangalore, India
+Email:    doneh7815@gmail.com
+Phone:    +91 987654321
+Location: Kochi, India
 Form:     Scroll down to the contact section!
 Status:   Available for internships & full-time roles.`
   };
